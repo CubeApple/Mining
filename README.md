@@ -1,5 +1,9 @@
 # ⛏️ Mining (마이닝)
 
+<img width="952" height="530" alt="화면 캡처 2026-08-13 163935" src="https://github.com/user-attachments/assets/c97893ec-fafe-4704-8f4f-e7eb853f7e73" />
+
+<img width="956" height="536" alt="화면 캡처 2026-08-13 164023" src="https://github.com/user-attachments/assets/7e64ac92-e4f1-4f63-8fd3-9c3f5948ffc7" />
+
 **`Mining`**은 단순한 클릭으로 시작해 무한한 광산의 주인이 되는 **파이썬/Pygame 기반의 클릭커 & 방치형 광물 채굴 게임**입니다.
 
 다양한 광물을 채굴하고, 강력한 곡괭이를 제작 및 강화하며, 자신만의 스킬 트리를 찍어 광산을 대규모로 확장해보세요!
